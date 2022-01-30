@@ -13,3 +13,7 @@ Budujemy modułową świecącą i programowalną podłogę naciskową na wzór h
 # BoM (Bill of Materials)
 
 TBD
+
+# Inspiracje
+
+ - https://hackaday.io/project/4209-interactive-disco-dance-floor

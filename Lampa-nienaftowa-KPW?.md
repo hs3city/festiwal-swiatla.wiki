@@ -1,3 +1,5 @@
+![Model lampy Łukasiewicza](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muzeum_Regionalne_PTTK_w_Gorlicach_058.JPG/800px-Muzeum_Regionalne_PTTK_w_Gorlicach_058.JPG)
+
 KPW = Kurs + Projekt + Wystawa
 
 [Kurs - https://enauczanie.pg.edu.pl/moodle/course/view.php?id=2601](https://enauczanie.pg.edu.pl/moodle/course/view.php?id=2601) 

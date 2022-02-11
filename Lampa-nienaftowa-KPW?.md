@@ -1,4 +1,7 @@
 ![Model lampy Łukasiewicza](https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Muzeum_Regionalne_PTTK_w_Gorlicach_058.JPG/800px-Muzeum_Regionalne_PTTK_w_Gorlicach_058.JPG)
+Model zbliżony do niezachowanego prototypu lampy Łukasiewicza. 
+W oryginale zbiornik i kominek nie były ze szkła, a odpowiednio: z blachy oraz miki. 
+Muzeum Regionalne PTTK w Gorlicach
 
 KPW = Kurs + Projekt + Wystawa
 

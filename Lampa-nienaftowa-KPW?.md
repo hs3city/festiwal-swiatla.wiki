@@ -9,7 +9,7 @@ KPW = Kurs + Projekt + Wystawa
 
 Projekt - warsztaty - [Hevelianum](https://hevelianum.pl/), Cumy, [Conradinum](https://conradinum.edu.gdansk.pl/pl) (?)
 
-Wystawa - Dom Zdrojowy w Brzeźnie (?)
+Wystawa - [Dom Zdrojowy w Brzeźnie](https://hevelianum.pl/obiekty/dom-zdrojowy-w-brzeznie/) (?)
 
 
 

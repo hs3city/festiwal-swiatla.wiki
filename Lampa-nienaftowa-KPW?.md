@@ -16,7 +16,7 @@ Wystawa - [Dom Zdrojowy w Brzeźnie](https://hevelianum.pl/obiekty/dom-zdrojowy-
 
 Referencje
 
-https://encyklopedia.interia.pl/gwara-uczniowska/news-kapewu,nId,2118736
-https://culture.pl/pl/artykul/kapewu-krotki-slowniczek-dawnych-slangow
-https://tr-ex.me/t%C5%82umaczenie/polski-angielski/kapewu
-https://3d3miasto.pl/subpages/statute.html
+* https://encyklopedia.interia.pl/gwara-uczniowska/news-kapewu,nId,2118736
+* https://culture.pl/pl/artykul/kapewu-krotki-slowniczek-dawnych-slangow
+* https://tr-ex.me/t%C5%82umaczenie/polski-angielski/kapewu
+* https://3d3miasto.pl/subpages/statute.html

@@ -4,7 +4,7 @@ Model zbliżony do niezachowanego prototypu lampy Łukasiewicza.
 W oryginale zbiornik i kominek nie były ze szkła, a odpowiednio: z blachy oraz miki. 
 Muzeum Regionalne PTTK w Gorlicach
 
-**KPW** = **K**urs + **P**rojekt + **W**ystawa
+**KPW** = **K**urs + **P**rojektowanie + **W**ystawa
 
 [Kurs - https://enauczanie.pg.edu.pl/moodle/course/view.php?id=2601](https://enauczanie.pg.edu.pl/moodle/course/view.php?id=2601) 
 

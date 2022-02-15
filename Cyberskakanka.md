@@ -12,7 +12,8 @@ Budujemy modułową świecącą i programowalną podłogę naciskową na wzór h
 
 # BoM (Bill of Materials)
 
-TBD
+Prototyp 1:
+https://docs.google.com/spreadsheets/d/1aAnSd4tZskF7GQJ-zDjo0tOUstpJn5Lg0YCMNU8TXSc/edit#gid=0
 
 # Inspiracje
 

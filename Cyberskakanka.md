@@ -25,6 +25,14 @@ https://docs.google.com/spreadsheets/d/1aAnSd4tZskF7GQJ-zDjo0tOUstpJn5Lg0YCMNU8T
 
 ![](https://user-images.githubusercontent.com/695373/154836220-bf178bea-e607-40b1-b0e2-ae633c1ac398.jpg)
 
+# Kod źródłowy
+
+Kod źródłowy dla Arduino do kontroli koloru i przetwarzania nacisku dostępny na GitHub: https://github.com/hs3city/festiwal-swiatla/blob/main/Waga_z_ledem.ino
+
+## Zależności
+
+Biblioteka [HX711-master.zip](https://github.com/hs3city/festiwal-swiatla/files/8149103/HX711-master.zip)
+
 # Inspiracje
 
  - https://hackaday.io/project/4209-interactive-disco-dance-floor
